@@ -1,0 +1,28 @@
+{
+  "name": "reactbeginnerprojects",
+  "version": "1.0.0",
+  "description": "This is Namaste React for Interview Prep",
+  "homepage": "https://github.com/08vani/namaste-react#readme",
+  "bugs": {
+    "url": "https://github.com/08vani/namaste-react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/08vani/namaste-react.git"
+  },
+  "license": "ISC",
+  "author": "Vani Sikka",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
